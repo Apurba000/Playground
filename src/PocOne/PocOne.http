@@ -1,0 +1,6 @@
+@PocOne_HostAddress = http://localhost:5174
+
+GET {{PocOne_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

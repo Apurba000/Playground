@@ -4,14 +4,15 @@
     </PropertyGroup>
     <ItemGroup>
         <!-- OpenTelemetry -->
-        <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.10.0" />
-        <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.9.0" />
-        <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.10.0" />
+        <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0" />
+        <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.22.0" />
+        <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
 
         <!-- Logging -->
-        <PackageVersion Include="Serilog.Sinks.Seq" Version="8.0.0" />
+        <PackageVersion Include="Serilog.AspNetCore" Version="10.0.0" />
+        <PackageVersion Include="Serilog.Sinks.Seq" Version="9.2.0" />
 
         <!-- OpenApi -->
-        <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.1" />
+        <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
     </ItemGroup>
 </Project>
